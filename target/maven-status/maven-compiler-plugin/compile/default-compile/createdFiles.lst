@@ -1,0 +1,4 @@
+com\hospital\App.class
+com\hospital\service\ScheduleService.class
+com\hospital\model\Doctor.class
+com\hospital\model\TimeSlot.class
